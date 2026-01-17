@@ -223,30 +223,43 @@ GET /tradability?asset=btc
     "price_change_24h": 2.35,
     "volume_24h": 28500000000
   }
-}
+1.  **Clone the Repo**
+    ```bash
+    git clone https://github.com/MUTHUKUMARAN-K-1/crypto-engine.git
+    cd crypto-engine
+    ```
+
+2.  **Run the Engine** (Windows)
+    Double-click `run.bat` 
+    *or run in terminal:*
+    ```cmd
+    run.bat
+    ```
+    *This script automatically creates the virtual environment and installs dependencies.*
+
+3.  **Access Dashboard**
+    Open your browser to: `http://localhost:8000/dashboard`
+
+---
+
+## 🔧 Configuration
+
+The app works out-of-the-box (Free Tier). To enable advanced AI explanations, rename `.env.example` to `.env` and add your key:
+
+```ini
+# .env
+OPENROUTER_API_KEY=your_key_here
+OPENROUTER_MODEL=deepseek/deepseek-r1-distill-llama-70b:free
 ```
 
----
+## 🤝 Contributing
 
-## 🖥️ Frontend Dashboard
+Built for the **WEEX Alpha Awakens Hackathon**. 
+Pull requests are welcome!
 
-The engine includes a **premium web dashboard** with:
+## 📜 License
 
-- **Dark theme** with glassmorphism effects
-- **Animated background** orbs
-- **Real-time regime visualization** with probability bars
-- **Circular tradability score** indicator
-- **Market data display** with live stats
-
-### Access the Dashboard
-
-After starting the server:
-- **Dashboard**: http://localhost:8000/dashboard
-- **API Docs**: http://localhost:8000/docs
-
-The dashboard is served directly by FastAPI - no separate frontend server needed.
-
----
+MIT License. See [LICENSE](LICENSE) for details.
 
 ## 📖 API Documentation
 
